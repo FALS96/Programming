@@ -2,7 +2,7 @@
 
 # Objective #
 To offer material support to anyone interested in the field of business intelligence, 
-continuous improvement and data analysis, with examples, lightning projects, quick reference guides and technical notes.
+continuous improvement and data analysis, with digital tools in examples, lightning projects, quick reference guides and technical notes.
 
 # Python #
 - Data analysis with Pandas and NumPy
@@ -50,6 +50,3 @@ continuous improvement and data analysis, with examples, lightning projects, qui
 - Best practices
 - Cheat sheets
 - Personal learning documentation
-  
-# About the Author #
-*Lira Felix*
