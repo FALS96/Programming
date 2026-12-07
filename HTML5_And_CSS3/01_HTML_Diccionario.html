@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUIA HTML 1</title>
+</head>
+<body>
+
+    <!--TAMAÑOS Y FUNCIONES DE TITULOS-->
+<h1>solamente se ocupa una vez para mejorar el resultado de busquedas en los motores</h1>
+<h1>Esto sirve para un subtitulo de diferente tamaño</h1>
+<h2>Esto sirve para un subtitulo de diferente tamaño</h2>
+<h3>Esto sirve para un subtitulo de diferente tamaño</h3>
+<h4>Esto sirve para un subtitulo de diferente tamaño</h4>
+<h5>Esto sirve para un subtitulo de diferente tamaño</h5>
+<h6>Esto sirve para un subtitulo de diferente tamaño</h6>
+
+    <h2>TEXTOS</h2>
+    <!--<P> NOS SIRVE PARA COLOCAR TEXTO EN LA PAGINA WEB DE MANERA CORRECTA-->
+    <p>Ejemplo</p> 
+
+    <h2>BOTONES</h2>
+    <!--OPCIONES DE BOTONES QUE SE COLOCAN EN LA PAGINA WEB-->
+    <button>Boton 1</button>
+    <button>Boton 2</button>
+
+    <h2>RESALTAR TEXTO</h2>
+    <!--PARA ELLO SE SELECCIONA EL ELEMENTO STRONG QUE SIRVE PARA RESALTAR-->
+
+    <h2>LISTAS</h2>
+    <!--TENEMOS DOS PRINCIPALES LISTAS: ORDENADAS(CON NUMEROLOGIA) Y DESORDENADAS-->
+
+    <!--ORDENADAS-->
+    <P>Ordenedas:</P>
+    <ol>
+        <li>Lista de items</li>
+        <li>Lista de intems</li>
+        <li>Lista de items</li>
+        <li>Lista de items</li>
+    </ol>
+    <!--DESORDENADAS-->
+    <P>Desordenadas</P>
+    <ul>
+        <li>Lista de items</li>
+        <li>Lista de items</li>
+        <li>Lista de items</li>
+        <li>Lista de items</li>
+    </ul>
+
+    <h2>ENLACES/LINKS</h2>
+<h3>Enlaces externos abriendo en la misma pagina</h3>
+<!--ESTOS ENLACES SE OCUPAN PARA ABRIR EL LINK EN LA MISMA PAGINA-->
+
+<a href="https://Youtube.com">Link a Youtube en la misma pagina</a>
+
+<h3>Enlaces externos abriendo Link en una pagina nueva</h3>
+<!--ESTOS ENLACES SE OCUPAN PARA ABRIR EL LINK EN UNA NUEVA PAGINA-->
+
+<a href="https://Youtube.com" target="_blank">Link a Youtube pero en otra pagina</a>
+
+<h3>Pasar el cursor sobre el Link y muestre alguna descripcion</h3>
+<!--LEYENDAS AL PASAR EL CURSOR POR ARRIBA DEL LINK-->
+
+<a href="https://Youtube.com" title="Descripcion de Youtube">Link a Youtube</a>
+
+
+<h2>IMAGENES</h2> Ojo: Se debe de guardar la imagen en formato PNG y en la misma carpeta donde se ubica el archivo HTML que se esta desarrollando
+<!--DE NO ESTAR LA IMAGEN DESCARGADA EN LA MISMA CARPETA, NO PERMITE MOSTRARLA EN LA PAGNA-->
+<p><img src="inteligencia artificial.png" alt="Leyenda de Imagen de inteligencia artificial en caso de que la imagen tenga alguna especia de error"></p>
+<!--EN CSS PODEMOS ESTABLECER PERSONALIZACION DE LA IMAGEN A GUSTO PROPIO-->
+
+<h2>RUTAS</h2>
+    Para mover de carpetas anteriores o laterales se utiliza: ../Y descripcion 
+
+<h2>FORMULARIOS O FORMS</h2>
+<!--ESTOS ELEMENTOS SIRVEN PARA AGREGAR TEXTOS Y MANEJAR LA INFORMACION A OTRO NIVEL-->
+<FORM>
+    <input type="text">
+    <input type="submit" value="Agregar boton con leyenda para enviar">
+    <input type="button"> <br>
+    <input type="time"> <br>
+    <input type="email"> <br>
+    <input type="password"> <br>
+    <input type="checkbox"> <br>
+    <input type="file" value="Enviar archivo">
+    <!--EL ATRIBUTO DE TYPE MANEJA VARIOS CIENTOS DE OPCIONES. LAS ANTERIORES SON LAS MAS COMUNES-->
+
+</FORM>
+
+<h2>ATRIBUTOS</h2>
+<!--SON ATRIBUTOS DE FUNCIONALIDAD YA QUE SE CREAN COMO REGLA DE MANDATO PARA PODER ANEZAR/EBVIAR EL VALOR CREADO-->
+<FORM>
+    <p><strong>Atributo required(atributo de funcionalidad)</strong> sirve para realizar alguna condicion en donde sea requisito llenar el formulario antes de mandarlo <br></p>
+<input type="text" required><br>
+<!--EL AGREGAR EL ATRIBUTO DE REQUIERED OCASIONA UNA CONDCIONAL DE REQUERIMIENTO-->
+
+<p><strong>Atributo name(atributo de funcionalidad)</strong> sirve para condicionar el username al momento de mandarlo al servidor y este lo valide realizando que es un username(esto sirve para cuando se esta programando) y no algun otro dato<br></p>
+<!--AL AGREGAR EL ATRIBUTO DE NAME SE CREA LA CONDICIONAL DE ENVIAR EL DATO A SERVIDORES-->
+<input type="text" name="Usuario">
+<input type="email" name="Correo"> <br>
+
+<input type="submit">
+
+<H2>ATRIBUTO:PLACEHOLDER</H2>
+<!--ATRIBUTO PLACEHOLDER SIRVE PARA AGREAGR UNA MARCA DE AGUA EN EL INPUT A RELLENAR-->
+<input type="text" placeholder="Escribe un texto"> 
+<input type="email" placeholder="Aqui va tu email">
+</FORM>
+
+
+</body>
+</html>
