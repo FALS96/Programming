@@ -1,5 +1,4 @@
-# Programming Portfolio #
-Welcome to my programming portfolio.
+# Welcome to my programming portfolio and personal materials #
 
 # Objective #
 To offer material support to anyone interested in the field of business intelligence, 
@@ -8,9 +7,10 @@ continuous improvement and data analysis, with examples, lightning projects, qui
 # Python #
 - Data analysis with Pandas and NumPy
 - Seaborn and matplotlib exercises
-          Data cleaning and transformation
-          Reporting automation
-          API integrations
+- Data cleaning and transformation
+- Reporting automation
+- API integrations
+
 # SQL #
 - Data querying and analysis
 - Joins and CTEs
