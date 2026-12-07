@@ -1,0 +1,101 @@
+/*PATRON DE DISEÑO: 1-HEADER 2-TRES COLUMNAS 3-FOOTER*/
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    flex-direction: column;
+    align-items: start;
+    min-height: 100vh;
+}
+
+div, body, header, nav, ul, footer {
+    box-sizing: border-box;
+}
+
+.main-navbar {
+    background-color: #48e;
+}
+
+.main-navbar ul {
+    display: flex;
+    padding: 0;
+   
+}
+
+.main-navbar li {
+    list-style: none;
+    margin: 4px;
+}
+
+.main-navbar a {
+    color: white;
+    display: inline-block;
+    padding: 6px 9px;
+
+}
+
+nav a {
+    text-decoration: none;
+
+
+}
+
+.main-wrapper, header, footer {
+    width: 100%;
+}
+
+/*MAIN SECTION */
+
+.main-wrapper {
+    display: flex;
+    flex-grow: 1;
+}
+
+aside, main {
+    padding: 10px;
+
+
+}
+
+.main-wrapper aside {
+    flex-grow: 1;
+}
+
+.secondary-navbar {
+    min-width: 200px;
+    text-align: center;
+}
+
+.secondary-navbar ul {
+    padding: 0;
+}
+
+.secondary-navbar a {
+    color: rgb(42, 105, 163);
+    display: inline-block;
+    padding: 10px;
+}
+
+.secondary-navbar li {
+    list-style: none;
+
+}
+
+/*FOOTER */
+
+footer {
+    margin-top: auto;
+    background-color: rgb(36, 35, 35);
+    padding: 40px;
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+  
+
+}
+
+@media screen and (max-width: 600px) {
+    aside:last-child {
+        display: none;
+    }
+}

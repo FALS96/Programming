@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUIA HTML 2</title>
+    <link rel="icon" href="Fabicon.jpg" type="image/jpg">
+</head>
+<body>
+    
+    <H1>TERMINOS Y CONDICIONES</H1>
+    <!--IDEAL PARA COLOCAR UNA CAJA DE TERMINOS Y CONDICIONES-->
+    <!--ENTRA COMO UN LABEL E INPUT TYPO CAJA-->
+    <label>Acepto los terminos y condiciones
+    <input type="checkbox" class="checkbox">
+
+    <h1>BARRAS DESPLEGABLES</h1>
+    <!--ESTA OPCION SE INSERTA DENTRO DE UN DIV(CAJA)-->
+    <!--A LA PAR DEBE DE LLEVAR UNA LABEL A SU VEZ UN SELECT Y OPCIONES(SON LAS QUE INCLUYEN LOS VALORES A SELECCIONAR)-->
+    <div>
+       <label>Opciones</label><br>
+       <select name="Type-of-user">
+        <Option value="user1">Opcion 1</Option>
+        <Option value="user2">Opcion 2</Option>
+        <Option value="user3">Opcion 3</Option>
+        <Option value="user4">Opcion 4</Option>
+        </select><br>
+         
+        <label>Ciudades</label><br>
+        <select name="Type-of-user">
+        <Option value="user1">Santiago</Option>
+        <Option value="user2">Tulancingo</Option>
+        <Option value="user3">CDMX</Option>
+        <Option value="user4">Tijuana</Option>
+        </select>
+
+      <p>Ojo: El <strong>value</strong> en HTML es importante ya que es un valor que el servidor identificara al momento de recibir/mandar informacion</p>
+      
+       
+     <h1>TEXTAREA</h1>
+     <!--PERFECTO PARA UNA CAJA DE COMENTARIOS, RESEÑAS, QUEJAS ETC-->
+        <textarea rows="8" name="Deja tu mensaje" placeholder="Deja tu mensaje..."></textarea>
+    
+    </div>
+    
+    <h1>DATALIST</h1>
+    <!--OPCIONES PREGUARDADAS DE 2 OPCIONES, COMO PASA CON LOS CORREOS ELECTRONICOS-->
+    <div>
+    <label>Referente seleccionado</label>
+        <input list="referente" name="referente">
+        <datalist id="referente">
+         <option value="Soy Dalto">Es una persona</option>
+         <option value="Empresa CHG">Es una empresa</option>
+         <option value="Soy Felipe">Es una persona</option>
+         </datalist>
+
+    </div>
+
+    <h1>DATALIST 2</h1>
+    <!--OPCIONES PREGUARDADAS DE 1 OPCION, COMO PASA CON LOS CORREOS ELECTRONICOS-->
+    <div>
+    <label>Referente seleccionado</label>
+        <input list="referente-2" name="referente-2">
+        <datalist id="referente-2">
+          <option value="Soy Dalto">Soy Dalto</option>
+          <option value="Empresa CHG">Empresa CHG</option>
+          <option value="Soy Felipe">Soy Felipe</option>
+         </datalist>
+
+    </div>
+   
+    <h1>FEELSET</h1>
+    <!--ELEMENTO QUE AYUDA A CREAR UNA PERCEPCION DE ELEMENTOS ENCERRADOS EN UNA CAJA VISUAL-->
+    <fieldset>
+       
+    <input type="text" placeholder="Nombre"> <br>
+    <input type="text" placeholder="Apellido"><br>
+    <input type="number" placeholder="Edad"> <br>
+    </fieldset>
+    <fieldset>
+        
+    <input type="email" placeholder="Email">
+    <input type="email" placeholder="Email">
+    </fieldset><br>
+
+    <input type="email" placeholder="Email">
+
+
+    <H1>LEGEND+FIELDSET</H1>
+    <!--ELEMENTO QUE AYUDA A CREAR UNA PERCEPCION DE ELEMENTOS ENCERRADOS EN UNA CAJA VISUAL, QUE A SU VEZ INCLUYE UNA LEYENDA EN EL MARGEN-->
+    <fieldset>
+        <legend>Informacion basica</legend>
+    <input type="text" placeholder="Nombre"> <br>
+    <input type="text" placeholder="Apellido"><br>
+    <input type="number" placeholder="Edad"> <br>
+    </fieldset>
+    <fieldset>
+        <legend>Correos de recuperacion</legend>
+    <input type="email" placeholder="Email">
+    <input type="email" placeholder="Email">
+    </fieldset><br>
+
+    <h1>METAETIQUETAS</h1>
+    <p>Para realizar comentarios a los desarrolladores se crearia de la siguiente manera</p>
+
+    <!--Esta es una prueba en donde tengo texto pero no se aprecia en la web-->
+
+    <h1>FABICONS</h1>
+    <!--Iconos de pagina-->
+    <P>Son los iconos que aparecen arriba de una pagina(justo a lado del nombre) <br>
+        Regularmente se crean de 32x32px o de 64x64px(se puede cambiar con apps en web) <br>
+        Esto con la codificacion: <br>
+        <strong>Link rel="icon href=Aqui se coloca el nombre del archivo local" type="image/png"></strong> (codificada antes de cerrar <strong>head</strong>)
+        </P>
+
+        <h1>METATAGS</h1>
+        <!--TODOS ESTOS META TAGS DEBEN DE IR JUSTO ARRIBA DE </head>-->
+        <P>Son etiquetas que sirven para describir aspectos de la pagina web y tener buenos posicionamientos entre paginas web <br>
+            <UL>
+                <li><strong>lang</strong>="<strong>es</strong>":Sirve para que el navehadro web detecte en que idioma se encuentra la pagina(este se encuentra en la parte superior de la pagina de HTML</li>
+                <li><strong>meta charset="UTF-8"</strong>: Indica el tipo de codificacion del documento que se esta realizando(este en especial permite el de todos los idiomas del mundo</li>
+                <li><strong>Name</strong>: Nombre del contenido que se esta declarando</li>
+                <li><strong>Content</strong>:el contenido tanto del tamaño, ancho y altura</li>
+                <li><strong>Name="author" content="Felix Lira"</strong>: Esta etiqueta significa quien es el autor</li>
+                <li><strong>Name="robots" content="No follow":</strong>le estamos diciendo al navegador web que no muestre la pagina web en motores de busqueda</li>
+                <li><strong>Name="author" content="nonarchive"</strong>: Esta etiqueta le indica al navegador web que no guarde nada de cache de nuestra pagina(agiliza velocidad o alenta en cargar)</li>
+                <li><strong>Name="author" content="noimageindex"</strong>: Para que no se muestren las imagenes de la pagina web en los motores de busqueda hasta que el usuario ingrese a la pagina web</li>
+                
+            </UL>
+
+            <h1>META OG</h1>
+            <!--IMAGENES QUE SE CARGAN COMO PREVISUALIZACION AL MOMENTO DE COMPARTIR LINKS DE VIDEOS O PUBLICACIONES-->
+            <P>Son tags que sirven para cargar una imagen predeterminada al momento de crear un Link(como por ejemplo cuando compartimos un enlace de TikTok en WhatsApp automaticamente se desplega una previsualizacion congelada del video asi como datos principales relacionados al video</P>
+            <UL>
+                <LI><strong>Name="OG:TITLE" content=""</strong>: Esta etiqueta es para el titulo</li>
+                <LI><strong>Name="OG:IMAGE" content=""</strong>: Esta etiqueta es para la imagen</li>
+                <LI><strong>Name="OG:description" content=""</strong>: Esta etiqueta es para elcontenido</li>
+                <LI><strong>Name="OG:url" content=""</strong>: Esta etiqueta es para la URL</li>
+                
+            </UL>
+
+             <h1>DETAILS AND SUMMARY OPCION 1</h1>
+    <!--LISTA BASICA DE DETALLES DE UN SOLO VALOR-->
+    <details><p>Doctor en urgencias con especialidad en medicina interna</p>
+    </details>
+
+    <h1>DETAILS AND SUMMARY OPCION 2</h1>
+    <!--LISTA BASICA DE DETALLES DE VARIOS VALORES-->
+    <details>
+        <summary>Tpos de sustancias(da click)</summary>
+    <ul>
+        <li>Colesterol</li>
+        <li>Sangre</li>
+        <li>Atomos</li>
+        <li>ATOX</li>
+        </details>
+    </ul>
+
+    <H1>LINKS O ENLACES(AVANZADOS)</H1>
+    <!--ELEMENTO QUE NOS SIRVE PARA DAR CLICK EN ALGUNA OAKABRA Y QUE NOS MANDE A UNA NUEVA PAGINA CON LA IFORMACION REQUERIDA-->
+
+    <label for="Terminos y condiciones"> Acepto los <a href="">terminos y condiciones</a>
+        <input type="checkbox">
+
+    </label>
+
+    <h1>LINKS O ENLACES AVANZADOS DENTRO DE LA MISMA PAGINA</h1>
+    <!--LINKS ESPECIFICOS PARA QUE NOS MANDE A UNA PALABRA DIRECTAMENTE DENTRO DE LA MISMA PAGINA WEB-->
+    <a href="#tiempo">Tiempo</a>
+    <!--HACER INCAPIE EN EL # EN EL 1ER VALOR Y ID EN EL 2DO VALOR PARA CREAR LA COREALACION-->
+
+    <h2>Control</h2>
+    <P>El concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidadEl concepto de control en español se refiere a la acción de comprobar, regular o influir en el funcionamiento de un sistema o proceso. Puede implicar la supervisión, fiscalización y la intervención para asegurar que se mantenga dentro de ciertos límites o se logren objetivos específicos. Además, el control puede referirse a la autoridad, mando y la governancia sobre un sistema o entidad.</P>
+    <h2>Teoria</h2>
+    <P>La teoría es un conjunto coherente y sistemático de conceptos, principios y leyes que se utilizan para explicar y predecir fenómenos en un campo específico del conocimiento. Proviene del griego "theoria", que significa "observar" o "contemplar". En el ámbito científico, una teoría se basa en datos empíricos y es susceptible de ser probada y validada mediante la experimentación. Las teorías permiten hacer predicciones sobre fenómenos futuros y son fundamentales para el avance del conocimiento</P>
+    <h2>Tesis</h2>
+    <P>Una tesis, también conocida como “trabajo especial de grado”, es en el mundo académico un trabajo monográfico de investigación. Se elabora con el fin de demostrar la capacidad analítica del estudiante y su manejo de los procedimientos de investigación. Por eso, la mayoría de los grados universitarios se otorgan tras la elaboración, defensa y aprobación de una tesis.</P>
+
+    
+    <h2 id="tiempo">Tiempo</h2>
+    <P>El tiempo es, en sentido general, una magnitud física que se utiliza para medir la duración, simultaneidad y separación de los hechos y acontecimientos. Esto permite ordenar acontecimientos en una secuencia, de la que se desprenden las nociones de pasado, futuro y presente.</P>
+    
+    <h1>DESCARGAR ARCHIVO</h1>
+    <!--DESCARGAR INFORMACION, PAGINAS, FORMULARIOS, ETC-->
+    <P>Para descargar alguna pagina o informacion se debe de realizar un Link con el nombre de la pagina <br>
+    seguido de el atributo download</P>
+
+    <div>
+        <a href="Details-Summary-Enlaces avanzados.html" download>Descargar archivo</a>
+    </div>
+    
+
+    
+</body>
+</html>

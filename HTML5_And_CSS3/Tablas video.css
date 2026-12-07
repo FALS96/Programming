@@ -1,0 +1,30 @@
+td, th
+{
+    border: 2px solid rgb(15, 15, 15); /*AGREGAR LINEA DE BORDE(EN ESTE CASO CUADRICULA)*/
+    text-align: center; /*ALINEACION DEL TEXTO*/
+    align-content: center; /*ALINEACION DEL CONYTENIDO*/
+    font-size: 30px; /*TAMAÑO DE LETRA*/
+    font-family: sans-serif; /*TIPO DE LETRAS*/
+    padding: 10px; /*TAMAÑO DE CUADRICULA DE BORDER*/
+    border-radius: 10px; /*CUADRICULA TOTALMENTE RECTA U OVALADA(ENTRE MAYOR SEA EL VALOR)*/
+
+}
+
+
+td
+{
+    color: #666; /*COLOR DE VALORES TD(VALORES DEBAJO DE TITULOS*/
+}
+
+video
+{
+    width: 750px; /*ANCHO DEL VIDEO*/
+    height: 600px; /*LARGO DEL VIDEO(TAMAÑO)*/
+    background: black; /*COLOR DE FONDO DE LA PANTALLA DE REPRODUCCION*/
+    
+
+}
+
+
+
+

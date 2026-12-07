@@ -1,0 +1,70 @@
+h1
+{
+   color: rgb(237, 240, 241); /*COLOR DE LA LETRA DEL TITULO*/
+   font-family: sans-serif; /*TIPO DE LETRA*/
+   margin: 25PX; /*MARGEN DEL TITULO*/
+}
+
+body
+{
+    background: rgba(0, 0, 0, 0.548); /*COLOR DEL FONDO DE LA PAGINA*/
+}
+
+/* CUANDO PASAMOS EL MOUSE POR H1(DE LAS MAS UTILIZADAS) */
+h1:hover{
+    color: rgba(197, 50, 50, 0.815);
+}
+
+/* SE APLICA CUANDO MANTENEMOS CLICK EN H1(DE LAS MAS UTILIZADAS) */
+h1:active {
+    background-color: black;
+    color: yellow;
+
+}
+
+/* SE PROCEDE A PONER DE COLOR AMARILLO UNICAMENTE EL PRIMER ELEMENTO */
+li:first-child {
+    color: rgb(192, 172, 57);
+
+}
+
+/* SE PROCEDE A PONER DE COLOR VERDE UNICAMENTE EL ULTIMO ELEMENTO */
+li :last-child {
+    color: rgb(52, 133, 52);
+    
+}
+
+/* SE PROCEDE A PONER DE COLOR AZUL CUALQUIER ELEMENTO DENTRO DEL PARENTESIS ELEMENTO */
+li:nth-child(3) {
+    color: rgb(9, 62, 238);
+}
+
+
+div
+{
+    color: blanchedalmond; /*COLOR DE LA LETRA DENTRO DEL DIV*/
+    padding: 30px /*MARGENES*/
+}
+
+/*SIRVE PARA PONER DE OTRO COLOR UNICAMENTE LA PRIMERA LINEA*/
+.Ejemplo-1::first-letter
+{
+    color: rgb(224, 37, 37); /*COLOR DE LA LETRA A CAMBIAR EN LA PRIMER PALABRA*/
+    font-size: 3em; /*TAMAÑO DE LA LETRA EN OTRA UNIDAD DE MEDIDA NO HABITUAL*/
+    letter-spacing: -8px; /*ESPACIO ENTRE LA PRIMER LETRA*/
+    
+}
+/*SE MODIFICA UNICAMENTE LA PRIMER LINEA DE UN PARRAFO*/
+div::first-line
+{
+     color: rgb(255, 0, 0); /*COLOR DE LA LINEA A MODIFICAR*/
+}
+
+/*SE MODIFICA UNICAMENTE EL PLACEHOLDER*/
+input::placeholder
+{
+    color: rgb(223, 29, 77); /*COLOR DEL PLACEHOLDER A MODIFICAR*/
+    background-color: white; /*COLOR DE FONDO DEL PLACEHOLDER*/
+    
+}
+

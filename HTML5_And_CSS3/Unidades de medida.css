@@ -1,0 +1,76 @@
+body 
+{   
+    background: rgba(32, 31, 31, 0.11); /*AGREGAR FONDO DE COLOR A LA PAGINA COMPLETA*/
+
+}
+
+
+.unidad-uno
+{
+    background: rgb(168, 167, 167); /*AGREGAR FONDO DE COLOR UNICAMENTE A EL DIV(CLASE) SLECCIONADO*/
+    padding: 20px; /*PARA EL TAMAÑO DEL MARGEN */
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; /*TIPO DE LETRA*/
+    text-align: center; /*ALINEAR TEXTO IMTERIOR DEL DIV*/
+    width: 90%; /*ESTABLECER ANCHO DEL ELEMENTO. APLICA EN LETRAS TAMBIEN. PUEDE SER EN PX, % ETC*/
+
+    
+}
+
+h1
+{
+    margin: 10px; /*MODIFICAR TAMAÑO DE MARGEN, POR ENDE, EL TAMAÑO TOTAL*/
+    background: white; /*ESTABLECER COLOR DE FONDO*/
+    font-family: Georgia, 'Times New Roman', Times, serif; /*TPO DE LETRA*/
+}
+
+ul
+{
+    background: rgba(153, 53, 53, 0.808); /*ESTABLECER COLOR DE FONDO*/
+    font-family: sans-serif;/*TPO DE LETRA*/
+   
+}
+
+.fondo-uno
+{
+    width: 600px; /*ANCHO DE IMAGEN PEGADA(EN ESTE CASO)*/
+    height: 400px; /*ALTO DE IMAGEN PEGADA(EN ESTE CASO)*/
+    background-image: url("https://th.bing.com/th/id/R.8081bb49c6f3d2d1f5cc2e61a8d86bf3?rik=O0BQ9r4L2AAB0g&pid=ImgRaw&r=0"); /*URL DE IMAGEN QUE QUEREMOS MOSTRAR EN LA WEB*/
+}
+
+.gradientes
+{
+    width: 800px; /*ANCHO DEL DIV*/
+    height: 400px; /*ALTO DEL DIV*/
+    font-size: 50px; /*TAMAÑO DE LETRA*/
+    font-family: Arial, Helvetica, sans-serif; /*TIPO DE LETRA*/
+    text-align: center; /*ALINEACION DEL TEXTO*/
+    background: linear-gradient(red,rgba(255, 255, 255, 0.144)) /*TIPO DE DEGRADADO(GRADIENT) Y COLORES*/
+    }
+
+    .gradientes-dos
+{
+    width: 800px; /*ANCHO DEL DIV*/
+    height: 400px; /*ALTO DEL DIV*/
+    font-size: 50px; /*TAMAÑO DE LETRA*/
+    font-family: Arial, Helvetica, sans-serif; /*TIPO DE LETRA*/
+    text-align: center; /*ALINEACION DEL TEXTO*/
+    background: radial-gradient(rgb(197, 197, 38),transparent) /*TIPO DE DEGRADADO(GRADIENT) Y COLORES*/
+    }
+
+     .sombra-uno
+     {
+        width: 500px; /*ANCHO DEL DIV*/
+        height: 500px; /*ALTO DEL DIV*/
+        font-size: 50px; /*TAMAÑO DE LETRA*/
+        font-family: Arial, Helvetica, sans-serif; /*TIPO DE LETRA*/
+        text-align: center; /*ALINEACION DEL TEXTO*/
+        box-shadow: 25px 20px 50px 10px black; /*TIPO DE SOMBRA Y PARAMETROS DE LA SOMBRA, ASI COMO COLOR DE SOMBRA*/
+     }
+
+     .sombra-dos
+     {
+        width: 160px; /*ANCHO DEL DIV*/
+        height: 40px; /*ALTO DEL DIV*/
+        border-radius: 100%; /*PORCENTAJE DE SOMBRA*/
+        filter: drop-shadow(0px 0px 15px rgb(76, 177, 76)); /*TIPO DE SOMBRA Y PARAMETROS DE LA SOMBRA, ASI COMO COLOR DE SOMBRA*/
+     }

@@ -1,0 +1,83 @@
+body
+{
+    background-color: rgb(17, 17, 17); /*COLOR DE FONDO DE LA PAGINA*/
+    font-family: sans-serif; /*TIPO DE LETRA*/
+    color: white; /*COLOR DE LA LETRA*/
+    margin: 40PX; /*MARGENES LATERALES(SEPARACION ENTRE PAREDES DE PAGINA*/
+    
+}
+
+.box-1
+{
+    width: 200px; /*ANCHO DEL DIV*/
+    height: 200px; /*ALTURA DEL DIV*/
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; /*TIPO DE LETRA*/
+    background-color: rgb(160, 26, 26); /*COLOR DE LETRA AL COLOCAR CURSOR*/
+    margin: auto; /*MARGEN AUTO PARA CENTRARLO AUTOMATICAMENTE*/
+    text-align: center; /*ALINEACION DEL TEXTO*/
+    align-content: center; /*ALINEACION DEL CONTENIDO*/
+    margin-top: 50px; /*MARGEN SUPERIOR*/
+    font-size: 50px; /*TAMAÑO DEL TEXTO*/
+    transition-property: color; /*SE INDICA UN TIPO DE TRANSICION DE COLOR*/
+    transition-duration: 4s; /*DURACION DE LA TRANSICION*/
+    transition-delay: 3S; /*DURACION DE LA TRANSICION ANTES DE REGRESAR A LA NORMALIDAD*/
+     /*HAY QUE PASAR EL CURSOR PARA APRECIAR LA PROPIEDAD*/
+    
+}
+.box-1 :hover
+{
+    background-color: red; /*EL HOVER INDICA LA PROPIEDAD DE TRANSICION A LA QUE SE QUIERE LLEGAR(EN ESTE CASO EL COLOR DE FONDO)*/
+    color: rgb(13, 143, 218); /*COLOR DE LA LETRA DE LA TRANSICION FINAL*/
+    
+}
+
+.caja
+{
+    width: 450px; /*ANCHO DEL DIV*/
+    height: 450px; /*ALTURA DEL DIV*/
+    align-content: center; /*ALINEACION DEL CONTENIDO*/
+    text-align: center; /*ALINEACION DEL TEXTO*/
+    margin-top: 100px; /*MARGEN SUPERIOR*/
+    font-size: 80px; /*TAMAÑO DE LA LETRA*/
+    transition-property: left; /*CONDICIONAL DE ANIMACION(EN ESTE CASO ES HACIA LA IZQUIERDA)*/
+    transition-duration: 4s; /*DURACION DE LA ANIMACION*/
+    transition-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1); /*TIPO DE TRANSICION Y PARAMETROS*/
+    background-color: rgba(226, 226, 40, 0.952); /*COLOR DE FONDO*/
+    color: rgb(192, 49, 49); /*COLOR DE LA LETRA DEL DIV*/
+    position:relative;
+    left: 0;
+/*HAY QUE PASAR EL CURSOR PARA APRECIAR LA animacion de movimiento*/
+    
+}
+.caja:hover.caja
+{
+    left: 300px; /*TRAYECTORIA DE MOVIMIENTO TOTAL Y HACIA QUE DIRECCION SE MOVERA*/
+}
+
+.Overflow-1
+{
+    width: 220px; /*ANCHO DEL DIV*/
+    height: 220px; /*ALTO DEL DIV*/
+    background-color: rgb(243, 242, 242); /*COLOR DE FONDO*/
+    color: red; /*COLOR DE LA LETRA*/
+    position: relative; /*POSICION DENTRO DE LA PAGINA WEB(IZQUIERDA, DERECHA, ETC)*/
+    border: 2px solid rgb(33, 155, 17); /*COLOR DEL BORDE DEL DIV*/
+    margin: auto; /*MARGEN CENTRADO DE MANERA AUTOMATICA*/
+    margin-top: 50px; /*MARGEN SUPERIOR*/
+    overflow: scroll; /*TIPO DE OVERFLOW(VENTANILLA MOVIBLE)*/
+}
+
+.Overflow-2
+{
+    width: 220px; /*ANCHO DEL DIV*/
+    height: 220px; /*ALTO DEL DIV*/
+    background-color: rgb(235, 11, 11); /*COLOR DE FONDO*/
+    color: rgb(243, 239, 239);
+    position: relative; /*POSICION DENTRO DE LA PAGINA WEB(IZQUIERDA, DERECHA, ETC)*/
+    border: 2px solid black; /*COLOR DEL BORDE DEL DIV*/
+    margin: auto; /*MARGEN CENTRADO DE MANERA AUTOMATICA*/
+    margin-top: 50px; /*MARGEN SUPERIOR*/
+    overflow: auto; /*TIPO DE OVERFLOW(VENTANILLA MOVIBLE)CON UN ENFOQUE EN CENTRADO CORRECTO*/
+
+    }
+

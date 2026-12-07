@@ -1,0 +1,51 @@
+
+/*UNA VEZ TENIENDO LA SIGUIENTE ESTRUCTURA, SE PROCEDE A RELLENAR CON LAS CARACTERISTICAS NECESARIAS. ESTO ES SOLO UN LAYOUT*/
+
+nav, header, footer, aside, main {
+    padding: 20px;
+    border: 2px solid black;
+
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: auto 1fr auto;
+    grid-auto-flow: dense;
+    margin: auto;
+    gap: 10px;
+    padding: 10px;
+    min-height: 100vh;
+    grid-template-areas: 
+    "header header header"
+    "nav main asaide"
+    "footer footer footer"
+
+}
+
+header {
+    grid-area: header;
+    background-color: rgb(58, 119, 160);
+    color: white;
+    border-color: rgb(20, 19, 19);
+}
+
+nav {
+    grid-area: nav;
+
+}
+
+main {
+    grid-area: main;
+}
+
+aside {
+    grid-area: asaide;
+}
+
+footer {
+    grid-area: footer;
+    background-color: black;
+    color: white;
+
+}

@@ -1,0 +1,72 @@
+body
+{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.flex-item
+{
+     width: 150px; /* EL WIDTH HACE QUE NUESTROS ELEMENTOS TENGAN FORMA ADECUADA Y NO ABSORBAN TODA LA PAGINA DE LADO A LADO */
+    height: 150px;
+    background-color: #911;
+    margin: 10px;
+    align-content: center;
+    text-align: center;
+    font-size: 40px;
+
+}
+
+.flex-item:first-child {
+    background-color: rgb(15, 8, 8);
+    color: white;
+    font-size: 40px;
+}
+
+
+/*CON ESTA PROPIEDAD LA PANTALLA SE AJUSTA DE ACUERDO A COMO MANEJEMOS LA PANTALLA(SON FLEXIBLES) */
+.flexbox-uno {
+    display: flex;
+    
+}
+
+/*CON ESTA PROPIEDAD LOS ELEMENTOS SE COLOCAN DE MANERA VERTICAL) */
+.flexbox-uno {
+    display: flex;
+    flex-direction: column; /*TAMBIEN: FLEX-DIRECTION: ROW PARA COLOCARLOS DE MANERA HORIZONTAL */
+
+}
+
+.flex-element {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(69, 172, 212);
+    align-items: center;
+    text-align: center;
+    font-size: 40px;
+    margin: 15px;
+
+}
+
+.flexbox-dos {
+    display: flex;
+    flex-wrap: wrap ; /*PERMITE AJUSTAR LA PANTALLA Y QUE LOS ELEMENTOS SE MUEVAN ARRIBA DEL OTRO EN LINEAS CONTINUAS VERTICALES U HORIZONTALES*/
+}
+
+.flex-task {
+    width: 150px;
+    height: 150px;
+    font-size: 20px;
+    margin: 15px;
+    background-color: yellow;
+    align-content: center;
+    text-align: center;
+}
+.flexbox-tres {
+    display: flex;
+    flex-flow: row wrap;
+    border: 2px solid black;
+    margin: 20px;
+    justify-content: space-around; /*SIRVE PARA ALINEAR EN EL EJE PRINCIPAL(BORDE COLOR NEGRO)*/
+}
+
+

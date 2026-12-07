@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas y video</title>
+    <link rel="icon" href="Fabicon.jpg">
+    <link rel="stylesheet" href="Tablas video.css">
+</head>
+<body>
+    <p>Sirve para organizar datos similar a excel. Recientemente solo se ocupan para datos tabulados</p>
+    
+    <h1>TABLAS</h1>
+
+    <table> </table> <!--ELEMENTO PARA CREAR TABLA-->
+        <tr> <!--AGREGAR VALORES-->
+            <!--TH VALORES PARA TITULOS O ENCABEZADOS-->
+            <th>Nombre</th> 
+            <th>Apellido</th>
+            <th>Ocupacion</th>
+            <th>Edad</th>
+            <th>Precio</th>
+            
+        </tr>
+        <tr>
+            <!--VALORES TD PARA INFORMACION DE CUERPO(CERO ENCABEZADOS)-->
+            <td>Antonio</td>
+            <td>Gomez</td>
+            <td>Minorista</td>
+            <td>44</td>
+            <td>$100</td>
+        </tr>
+
+        <tr>
+            <td>Esteban</td>
+            <td>Sanchez</td>
+            <td>Comprador</td>
+            <td>28</td>
+            <td>$15</td>
+        </tr>
+
+        <tr>
+            <td>Lucio</td>
+            <td>Carmona</td>
+            <td>Plomero</td>
+            <td>28</td>
+            <td>$450</td>
+        </tr>
+
+        <tr>
+            <td>Jose</td>
+            <td>Olivares</td>
+            <td>Gerente</td>
+            <td>55</td>
+            <td>$1500</td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Total:</td>
+            <td></td>
+        </tr>
+
+
+
+
+    </table> <!--SE CIERRA ELEMENTO DE TABLA-->
+
+    <h1>REPRODUCIR VIDEO</h1>
+
+    <p>Para reproducir video es algo muy similar a linkear una imagen ubicada en la <br>
+    misma carpeta, se descarga y se agrega etiqueta linkeada</p>
+    <ul>
+        <li><strong>Controls:</strong> Le da control al usuario del video como pausa etc</li>
+        <li><strong>Muted:</strong> Ayuda a reproducir en silencio</li>
+        <li><strong>Autoplay:</strong> Ayuda a reproducir solo el video(en conjunto con Muted ayuda a la repdoruccion automatica)</li>
+        <li><strong>loop:</strong> Ayuda a reproducir el video repetitivamente</li>
+
+    </ul>
+    <!--A CONTINUACION SE AGREGAN LOS VALORES ANTERIORMENTE MENCIONADOS-->
+    <video controls muted autoplay loop src="Video.mp4">Error en video(leyenda en caso de que no cargue el video)</video>
+
+
+</body>
+</html>

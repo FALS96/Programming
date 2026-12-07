@@ -1,0 +1,176 @@
+/*CUALQUIER PROPIEDAD A MODIFICAR DEBE DE LLEVAR UN PUNTO AL PRINCIPIO EN CSS PARA QUE EL SISTEMA LO PUEDA DETECTAR 
+A EXCEPCION DE LOS VALORES PREDETERMINADOS COMO: BODY, HEADER, SPAN ETC ETC*/
+
+span /*INDICATIVO DE CATEGORIA CLASS PARA MODIFICAR LAS PROPIEDADES DE UN SOLO ELEMENTO*/
+{color:rgb(9, 255, 0); 
+
+}
+
+.fuente
+{color:chocolate;   /*COLOR DE LA LETRA*/
+font-family: cursive; /*ESTILO DE LETRA*/
+font-size: 13px;      /*TAMAÑO DE LA LETRA*/
+
+}
+
+.Tamaño-de-texto 
+{font-size: 40px;     /*TAMAÑO DE LA LETRA*/
+
+}
+
+.Grosor-de-tipografia
+{font-weight: 900PX;   /*GROSOR DE LA LETRA*/
+
+}
+
+.Alineacion
+{
+    text-align: center; /*POSICION DE ALINEACION DEL TEXTO, CUADRO ETC ETC*/
+}
+
+h1
+{
+     text-align: center; /*POSICION DE ALINEACION DEL TEXTO, CUADRO ETC ETC*/
+
+}
+h2 
+{
+     text-align: center; /*POSICION DE ALINEACION DEL TEXTO, CUADRO ETC ETC*/
+
+}
+
+.Decoracion 
+{
+    text-decoration: underline; /*TIPO DE ARREGLO EN EL TEXTO COMO SUBRAYADO, TACHAS, ETC*/
+}
+
+.Espacio
+{
+    line-height: 2; /*ESPACIO ENTRE RENGLONES*/
+}
+
+.Separacion-de-letras
+{
+    letter-spacing: 6px; /*ESPACIO ENTRE LETRAS*/
+}
+
+.Mayusculas
+{    
+     text-transform: uppercase; /*CONVERTIR TEXTO EN MAYUSCULAS, MINUSCULAS*/
+     font-weight: bold;
+}
+
+div
+{
+    background: red; /*TIPO DE COLOR DE FONDO*/
+    width: 700px; /*ANCHURA DEL ELEMENTO(EN ESTE CASO UN DIV)*/
+    height: 200px; /*ALTURA DE UN ELEMENTO(EN ESTE CASO UN DIV*/
+}
+
+.Pading-o-relleno
+{
+    background:green; /*RELLENO DEL PADING(EN ESTE CASO TENEMOS MAS ELEMENTOD DENTRO DE ESTE DIV*/
+    width: 900px; /*ANCHURA DEL ELEMENTO*/
+    height: 150px; /*ALTITA DEL ELEMENTO*/
+}
+
+.formulario-input
+
+{
+    text-align: center; /*ALINEACION DEL ELEMENTO*/
+    padding: 5px 362px; /*MARGEN DEL ELEMENTO*/
+    margin: 1px; /*MARGEN DEL ELEMENTO*/
+
+}
+
+.formulario2
+
+{
+    text-align: center; /*ALINEACION DEL ELEMENTO*/
+    padding: 5px 250px; /*MARGEN DEL ELEMENTO*/
+    margin: 1px; /*MARGEN DEL ELEMENTO*/
+}
+
+
+.formulario-submit
+
+{
+    text-align: center; /*ALINEACION DEL ELEMENTO*/
+    padding: 5px 316px; /*MARGEN DEL ELEMENTO*/
+    margin: 1px; /*MARGEN DEL ELEMENTO*/
+}
+
+.box
+{
+    background: yellow; /*COLOR DE FONDO(EN ESTE CASO ES COLOR DE RELLENO/)*/
+    height: 150px; /*ALTURA DEL ELEMENTO*/
+    width: 150px; /*ANCHURA DEL ELEMENTO*/
+    margin: 20px; /*MARGEN DEL ELEMENTO*/
+}
+
+.Border
+
+{
+    font-size: 90px;             /*TAMAÑO DEL ELEMENTO*/
+    font-family: sans-serif;     /*TIPO DE LETRA*/
+    text-align: center;          /*ALINEACION DEL LA LETRA-*/
+
+    border-width: 15px;          /*TAMAÑO DE BORDE*/
+    border-color: blueviolet;  /*COLOR DE BORDE*/
+    border-style: solid;         /*TIPO/ESTILO DE BORDE*/
+    border-radius: 20px;         /*ARREGLO DE BORDE*/
+}
+
+.Border-dos
+{
+    font-size: 90px;            /*TAMAÑO DEL ELEMENTO*/
+    font-family: sans-serif;    /*TIPO DE LETRA*/
+    text-align: center;         /*ALINEACION DEL LA LETRA-*/
+
+    border-width: 15px;         /*TAMAÑO DE BORDE*/
+    border-color: blueviolet; /*COLOR DE BORDE*/
+    border-style: solid;        /*TIPO/ESTILO DE BORDE*/
+
+     /*OJO:EN EL SIGUIENTE APARTADO SE MANEJA EN % YA QUE SE MIDE EN RELACION A LA PAGINA COMPLETA(100% EQUIVALE AL TOTAL DE LA PAGINA)*/
+    border-radius: 200% 50%;    /*ARREGLO DE BORDE*/
+}
+
+.Border-tres
+{
+    font-size: 90px; /*TAMAÑO DEL ELEMENTO*/
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /*TIPO DE LETRA*/
+    text-align: center; /*ALINEACION DEL TEXTO*/
+
+    border-width: 15px;                  /*TAMAÑO DE BORDE*/
+    border-color: rgb(115, 199, 147);  /*COLOR DE BORDE*/
+    border-style: solid;                 /*TIPO/ESTILO DE BORDE*/
+    border-radius: 10PX 250PX 5PX 25PX;  /*ARREGLO DE BORDE*/
+}
+
+.Colores-RGB
+{
+    font-size: 80px; /*TAMAÑO DEL TEXTO*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; /*TIPO DE LETRA*/
+    text-align: center; /*ALINEACION DEL TEXTO*/
+    background: rgb(173, 90, 90); /*COLOR DE FONDO*/
+
+    /*OJO:EN EL SIGUIENTE APARTADO SE MANEJA EN % YA QUE SE MIDE EN RELACION A LA PAGINA COMPLETA(100% EQUIVALE AL TOTAL DE LA PAGINA)*/
+    height: 100% 100% 100% 500%; /*ALTURA DL ELEMENTO*/
+    width: 100% 200%; /*ANCHURA DEL ELEMENTO EN PORCENTAJE*/
+}
+
+.Exagecimal
+{
+    font-size: 60px; /*TAMAÑO DEL TEXTO*/
+
+    /*OJO:EN EL SIGUIENTE APARTADO SE MANEJA EN % YA QUE SE MIDE EN RELACION A LA PAGINA COMPLETA(100% EQUIVALE AL TOTAL DE LA PAGINA)*/
+    height: 100% 100% 100% 500%; /*ALTURA DL ELEMENTO*/
+    width: 100% 200%;
+
+    margin: 10px; /*MARGEN DEL ELEMENTO*/
+    padding: 70px; /*PADING(MARGEN) DEL ELEMENTO*/
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; /*TIPO DE LETRA*/
+    text-align: center;  /*ALINEACION DEL TEXTO*/
+    background: #09d   /*COLOR DE FONDO*/
+    
+}
