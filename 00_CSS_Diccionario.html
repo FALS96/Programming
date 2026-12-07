@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedades y personalizacion</title>
+    <link rel="stylesheet" href="Propiedades y personalizacion.css">
+</head>
+<body>
+    <H1>PROPIEDADES Y PERSONALIZACION</H1>
+    <P>Guia para darle presentacion a nuestro archivo HTML y pulir detalles esteticos mediante propiedades(diferente a atributos)
+    </P><br>
+
+    <h2>ESTILOS EN LINEA</h2>
+    <!--DARLE COLOR A LA LINEA DURECTAMENTE EN HTML-->
+    <p style="color:brown">Esta propiedad es para darle estilo en linea al texto(crear estilo a una sola linea con color)</p><br>
+    <p style="color: green;font-size: 30px;">Con esta propiedad podemos cambiar el tamaño del texto</p><br>
+     
+    
+    <p>Otra manera(y la mas adecuada) es agregar etiquetas de Links a otros archivos especialmente creados para anexar propiedades</p>
+     Estos Links deben de ir arriba del <strong>texto a modificar con propiedades</strong><br>
+     <p>Para ello crearemos un nuevo archivo llamado Propiedades y personalizacion css</p>
+     Al principio de la propiedad debemos de colocar el selector para indicar a que valor se le agregara la propiedad
+
+     <H2>SELECTORES BASICOS</H2>
+     <p>Que ocurre cuando quieras darle algun color a un solo elemento de una lista</p><br>
+     <strong>Para ello se utiliza la etiqueta span</strong>
+    <br>
+    <!--SE AGREGA ETIQUETA SPAN PARA IDENTIFICAR UN ELEMENTO ESPECIFICO Y DARLE PROPIEDADES MEDIANTE CSS-->
+    <ul>
+        <li>Camiseta</li>
+        <li>Short</li>
+        <li><span>Pantalon</span></li>
+        <li>Mallas</li>
+    </ul>
+
+    <h2>PROPIEDADES Y FUENTES PARA TEXTOS</h2>
+
+    <!--TIPO DE LETRA-->
+    <p class="fuente">Para agregar un estilo de fuente tipografica se realizara con la codificacion anterior(en este caso agregeue Fuentes para indicar texto a modificar)</p><br>
+
+    <!--TAMAÑO DE LA LETRA-->
+    <p class="Tamaño-de-texto">Modificar tamaño del texto</p><br>
+
+    <!--GROSOR DE LA LETRA-->
+    <p class="Grosor-de-tipografia">Grosor de la tipografia</p><br>
+
+    <!--ALINEACION DEL TEXTO(IZQUIERDA, DERECHA, CENTRADO)-->
+    <p class="Alineacion">Alineacion del texto</p><br>
+     
+    <!--DECORACION DE LETRAS EN TEXTOS-->
+    <p class="Decoracion">Sirve para decorar un texto, es decir, para sbrayarlos, tacharlos</p><br>
+     
+    <!--ESPACIO ENTRE LINEAS-->
+    <p class="Espacio">Sirve para darle el espacio entre lineas del texto<br></p>
+    
+    <!--ESPACIO ENTRE LETRAS-->
+    <p>Separacion de letras entre si<strong> normalmente en botones:</strong></p><br>
+    <p class="Separacion-de-letras">Como por ejemplo el siguiente texto es meramente para demostrar <br>
+    que X y Y son valores de algebra que tienen bastante peso en las <br>
+    matematicas y muy poco en la fisica, ya que son ramas totalmente diferentes <br>
+    al necesario.</p>
+    
+    <!--ESCRITURA EN MAYUSCULAS-->
+    <p class="Mayusculas">Convertir texto en mayuscula o minuscula, ya sea con uppercase o lowcase</p>
+
+    <h2>TIPOGRAFIAS EXTERNAS</h2>
+
+    <H3>METODO NUMERO 1</H3>
+    <p>El objetivo de esto es traer tipografias que no vengan en sistema predeterminado de <strong>Google Fonts</strong><br>
+    Solo es de entrar en la pagina, se le da <strong>selected family</strong> se copia y se pega directamente en CSS.
+    </p>
+
+    <H3>METODO NUMERO 2</H3>
+    <p>Directamente en el archivo CSS se esribe @font-dace <br>
+        <strong>font-family </strong>
+        <strong>src: url</strong>(En esta parte se anexa la carpeta en donde se descargo la Form) <BR>Ojo: Esto se descarga tambien de <strong>Google Fonts</strong>
+        <strong>font-weight: se coloca valor al gusto</strong>
+</p>
+
+<h2>BOX MODEL O MODELO DE CAJA</h2>
+    <P>En HTML todo se concidera una cajita. En resumen: Como se deberia de diseñar una pagina: </P>
+        <ul>
+            <li><strong>Content</strong>: Se refiere al area donde se muestra el texto o la imagen </li>
+            <li><strong>Pading</strong>: Es el espacio entre el contenido y el borde del elemento. Separacion del contenido</li>
+            <li><strong>Border</strong>: Se refiere al borde, lo que separa el content y el pading. Punteado, de colores etc..</li>
+            <li><strong>Margin</strong>: Separa el elemento de todos los elementos</li>
+        </ul>
+   
+
+    <h2>WIDTH AND HEIGHT</h2>
+    <div><h3>Titulo dentro de caja</h3>Con este codigo <strong>(div)</strong> podemos crear cajas en la pagina de diferentes tamaños <br>
+    Los tamaños se modifican en la hoja de CSS mediante <strong>width y height</strong>. Tambien otra opcion es el fondo <br>
+llamado Background <br> 
+Tu puedes agregar mas elementos dentro de la caja(codificacion Div) hasta armar tu estilo deseado</div> 
+
+<!--PADING AND MARGIN-->
+<h2>RELLENO Y MARGEN(PADING AND MARGIN)</h2>
+Esto es el contenido que separa de los bordes <br>
+A continuacion se presentan ejemplos: <br>
+<div class="Pading-o-relleno"><br>
+<form action="Formulario">
+    <input class="formulario-input" type="text" placeholder="Email"><br>
+    <input class="formulario-input" type="password" placeholder="Contraseña"><br>
+    <input class="formulario-input" type="submit"></div>
+
+</form>
+
+<P>Que pasa si quiero modificar un solo input de un conjunto de inputs <br>
+Se realiza el siguiente esquema: Class dentro de una class</P>
+<div class="Formulario2"><br>
+<form action="Formulario2">
+    <input class="formulario2" type="text" placeholder="Email">
+    <input class="formulario2" type="password"placeholder="Contraseña">
+    <input class="formulario2 formulario-submit"  type="submit"></div>
+
+</form>
+
+<p>Que pasa si quiero crear un par de <strong>Div</strong> y separarlos. Ahi es donde entran los margenes <strong>margin</strong></p>
+<div class="box" ></div>
+<div class="box" ></div>
+<div class="box" ></div>
+
+<!--BORDES Y ESTILOS-->
+<H2>BORDES Y ESTILOS</H2>
+<!--ESTILO 1-->
+<div class="Border">Borde de prueba</div>
+
+<!--ESTILO 2-->
+<p>Forma de redondear numero 2:</p>
+<div class="Border-dos">Borde de prueba dos</div>
+
+<!--ESTILO 3-->
+<p>Forma de redondear numero 3:</p>
+<div class="Border-tres">Borde de prueba tres</div>
+
+<h2>BOX SIZE O TAMAÑO DE LA CAJA</h2>
+Normalmente se utiliza para modificar el tamaño de un elemento
+
+<h2>COLORES NORMALES/RGB</h2>
+
+<ul>
+    <li><strong>RGB </strong>16.777.216 colores dividido en 3 valores</li>
+    <li><strong>Exagecimal</strong></li>
+    <li><strong>HSL</strong>misma dinamica que RGB</li>
+    <li><strong>RGBA</strong> Colores con luminosidad</li>
+    
+</ul>
+<div class="Colores-RGB">Colores personalizados RGB</div>
+<div class="Exagecimal">Colores con simbolo de <strong>#</strong>de 16 posibilidades</div>
+<p>En este caso tenemos varias posibilidades de acuerdo a # y 3 valores en combinacion con numeros y letras</p>
+
+
+</body>
+</html>
