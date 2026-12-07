@@ -1,4 +1,4 @@
-# Welcome to my programming portfolio and personal materials #
+*Welcome to my programming portfolio and personal materials*
 
 # Objective #
 To offer material support to anyone interested in the field of business intelligence, 
