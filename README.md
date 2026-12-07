@@ -23,7 +23,23 @@ continuous improvement and data analysis, with examples, lightning projects, qui
 - Pivot Tables
 - Dashboard development
 - KPI calculations
-  
+
+# HTML5 #
+- Semantic structure of web pages
+- Interactive forms and data validation
+- Tables, video, and multimedia content
+- Responsive layouts with Flexbox and Grid
+- Holy Grail Layout
+- Integration of modern components
+
+# CSS3 #
+- Advanced Flexbox
+- CSS Grid Layout
+- Pseudo-classes and pseudo-elements
+- Transitions and animations
+- Shadows and visual effects
+- Custom backgrounds
+
 # Power Automate #
 - Workflow automation
 - Automated notifications
