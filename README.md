@@ -50,3 +50,18 @@ continuous improvement and data analysis, with digital tools in examples, lightn
 - Best practices
 - Cheat sheets
 - Personal learning documentation
+
+# About the Author #
+*Lira Felix*
+
+Professional Interests:
+
+- Business Intelligence.
+- Data Analysis.
+- Supply Chain Analysis.
+- Warehouse Operations.
+- Inventory Management.
+- Data Engineer.
+- Process Automation.
+- Inventory Control Supervisor.
+
