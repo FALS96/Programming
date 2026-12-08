@@ -1,0 +1,132 @@
+
+POWER BI BLITZ
+----------------------------------------------------------------
+
+FLUJO DE TRABAJO
+----------------------------------------------------------------
+                __
+1 Extraer         ¦
+2 Transformar     ¦-- ETL
+3 Modelar       __¦
+
+4 Visualizar
+5 Compartir
+
+
+POWER QUERY - OPERACIONES COMUNES
+----------------------------------------------------------------
+
+Filtrar columnas
+Cambiar tipo datos
+Eliminar duplicados
+Merge
+Append
+Pivot
+Unpivot
+
+
+VISUALIZACIONES
+----------------------------------------------------------------
+
+- Tabla
+- Matriz
+- Tarjetas
+- Graficas de barras, pastel y lineas
+- Mapa
+- Gauge
+- KPI
+
+BUENAS PRACTICAS
+----------------------------------------------------------------
+
+Reducir columnas
+Evitar relaciones innecesarias
+Nombres descriptivos
+Usar medidas DAX
+
+----------------------------------------------------------------
+----------------------------------------------------------------
+
+DAX BLITZ
+----------------------------------------------------------------
+
+SUM
+
+Ventas Totales =
+SUM(Ventas[Monto])
+
+
+AVERAGE
+----------------------------------------------------------------
+
+Promedio Ventas =
+AVERAGE(Ventas[Monto])
+
+
+COUNT
+----------------------------------------------------------------
+
+COUNT(Ventas[SKU])
+
+
+DISTINCTCOUNT
+----------------------------------------------------------------
+
+DISTINCTCOUNT(Ventas[SKU])
+
+
+CALCULATE
+----------------------------------------------------------------
+
+CALCULATE(
+SUM(Ventas[Monto]),
+Ventas[Region]="Norte"
+)
+
+
+FILTER
+----------------------------------------------------------------
+
+FILTER(
+Ventas,
+Ventas[Monto] > 1000
+)
+
+
+IF
+----------------------------------------------------------------
+
+IF(
+[Ventas] > 10000,
+"Meta",
+"No Meta"
+)
+
+
+SWITCH
+----------------------------------------------------------------
+
+SWITCH(
+TRUE(),
+[Ventas] > 10000,"Excelente",
+[Ventas] > 5000,"Bueno",
+"Regular"
+)
+
+
+YTD
+----------------------------------------------------------------
+
+TOTALYTD()
+
+
+MTD
+----------------------------------------------------------------
+
+TOTALMTD()
+
+
+SAMEPERIODLASTYEAR
+----------------------------------------------------------------
+
+SAMEPERIODLASTYEAR()

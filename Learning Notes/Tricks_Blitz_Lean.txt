@@ -1,0 +1,196 @@
+LEAN MANUF.
+-----------------------------------------------------------------
+Maxima:
+
+No se puede mejorar
+lo que no se mide.
+
+No se puede medir
+lo que no esta estandarizado.
+
+Los dos pilares
+- Just In Time: Producir lo necesario.
+- Jidoka: Automatización con toque humano. Detener el proceso cuando exista una anormalidad
+
+
+CADENA DE VALOR
+-----------------------------------------------------------------
+
+Clasificar actividades en:
+
+VA: Value Added
+Agregan valor al cliente.
+
+NNVA:Necessary Non Value Added
+No agregan valor pero son necesarias.
+
+NVA: Non Value Added
+Desperdicios. Eliminarlas.
+
+
+LOS 8 DESPERDICIOS
+-----------------------------------------------------------------
+
+1 Sobreproducción
+2 Esperas
+3 Transporte
+4 Movimiento
+5 Inventario
+6 Defectos
+7 Retrabajos
+8 Talento desaprovechado
+
+
+TAKT TIME
+-----------------------------------------------------------------
+
+Determina el ritmo requerido para satisfacer la demanda.
+Takt Time = Tiempo Neto Disponible / Demanda Cliente
+
+
+CYCLE TIME
+-----------------------------------------------------------------
+
+Tiempo real requerido para ejecutar una operación
+Medición en piso de la cadena del valor
+
+Cycle Time = Real
+Takt Time = Objetivo
+
+
+LEAD TIME
+-----------------------------------------------------------------
+
+Lead Time = Suma de todos los tiempos de la cadena de valor
+
+
+OEE
+-----------------------------------------------------------------
+
+Overall Equipment Effectiveness
+OEE = Disponibilidad * Rendimiento * Calidad
+
+
+OWE
+-----------------------------------------------------------------
+Overall Warehouse Effectiveness
+Versión del OEE aplicada a almacenes.
+
+
+5S
+-----------------------------------------------------------------
+
+1 Seiri
+Clasificar.
+
+2 Seiton
+Ordenar.
+
+3 Seiso
+Limpiar.
+
+4 Seiketsu
+Estandarizar.
+
+5 Shitsuke
+Disciplina.
+
+
+VALUE STREAM MAPPING
+-----------------------------------------------------------------
+
+Objetivo: Visualizar flujo - Reducir Lead Time
+
+- Materiales
+- Información
+- Inventarios
+
+Identificar:
+
+- Desperdicios
+- Cuellos de botella
+- Esperas
+
+Indicadores VSM principales:
+
+- TC
+- LT
+- VA
+- NVA
+- WIP
+- HC
+- OEE
+- FPY
+- Uptime
+- Takt Time
+
+
+RCA
+-----------------------------------------------------------------
+
+Objetivo: Encontrar problemas de causa raíz.
+
+1 Definir problema
+2 Contener
+3 Recopilar datos
+4 Analizar causas
+5 Encontrar causa raíz
+6 Implementar acciones
+7 Verificar efectividad
+
+
+ISHIKAWA
+-----------------------------------------------------------------
+
+Objetivo: Diagrama que ayuda al RCA
+Categorías clásicas
+
+- Método
+- Mano de obra
+- Maquinaria
+- Material
+- Medición
+- Medio ambiente
+
+
+PDCA
+-----------------------------------------------------------------
+Objetivo: Ejecutar planes de mejora estandarizados.
+
+1 Plan
+2 Do
+3 Check
+4 Act
+
+KPIs CRÍTICOS DE MANUFACTURA
+-----------------------------------------------------------------
+
+Objetivo: Medición de procesos
+
+- OEE
+- Scrap
+- PPM
+- FPY
+- Yield
+- MTBF
+- MTTR
+- Lead Time
+- Cycle Time
+- Takt Time
+- OTIF
+
+
+ANÁLISIS FINANCIERO PARA PROYECTOS LEAN
+-----------------------------------------------------------------
+
+Objetivo: Asegurar retornos de inversión y panoramas financieros respecto a proyectos de optimización.
+
+- ROI
+- Payback
+- Cost Benefit
+- NPV
+- IRR
+- TCO
+- COPQ
+- Throughput
+- Break Even

@@ -1,0 +1,212 @@
+SQL BLITZ
+----------------------------------------------------------------
+
+CONCEPTOS FUNDAMENTALES
+----------------------------------------------------------------
+
+SQL = Structured Query Language
+
+Objetivos principales:
+
+- Consultar datos
+- Insertar datos
+- Actualizar datos
+- Eliminar datos
+- Administrar bases de datos
+
+BD comunes:
+
+SQL Server
+MySQL
+PostgreSQL
+Oracle
+SQLite
+
+
+SELECT
+----------------------------------------------------------------
+
+Consultar todas las columnas
+
+SELECT *
+FROM Inventario;
+
+Consultar columnas especificas
+
+SELECT
+SKU,
+Descripcion,
+Stock
+FROM Inventario;
+
+
+WHERE
+----------------------------------------------------------------
+
+SELECT *
+FROM Inventario
+WHERE Stock < 50;
+
+Operadores
+
+=
+<>
+>
+<
+>=
+<=
+
+
+ORDER BY
+----------------------------------------------------------------
+
+ASC
+
+ORDER BY Stock ASC;
+
+DESC
+
+ORDER BY Stock DESC;
+
+
+DISTINCT
+----------------------------------------------------------------
+
+SELECT DISTINCT Proveedor
+FROM Inventario;
+
+
+COUNT
+----------------------------------------------------------------
+
+SELECT COUNT(*)
+FROM Inventario;
+
+
+SUM
+----------------------------------------------------------------
+
+SELECT SUM(ValorInventario)
+FROM Inventario;
+
+
+AVG
+----------------------------------------------------------------
+
+SELECT AVG(Costo)
+FROM Inventario;
+
+
+MIN Y MAX
+----------------------------------------------------------------
+
+SELECT MIN(Stock)
+SELECT MAX(Stock)
+
+
+GROUP BY
+----------------------------------------------------------------
+
+SELECT
+Categoria,
+SUM(ValorInventario)
+FROM Inventario
+GROUP BY Categoria;
+
+
+HAVING
+----------------------------------------------------------------
+
+SELECT
+Categoria,
+SUM(ValorInventario)
+FROM Inventario
+GROUP BY Categoria
+HAVING SUM(ValorInventario) > 100000;
+
+
+INNER JOIN
+----------------------------------------------------------------
+
+SELECT
+I.SKU,
+V.Ventas
+FROM Inventario I
+INNER JOIN Ventas V
+ON I.SKU = V.SKU;
+
+LEFT JOIN
+----------------------------------------------------------------
+
+Mantiene todos los registros de la izquierda.
+
+
+RIGHT JOIN
+----------------------------------------------------------------
+
+Mantiene todos los registros de la derecha.
+
+
+CASE
+----------------------------------------------------------------
+
+CASE
+WHEN Stock < 20 THEN 'Critico'
+WHEN Stock < 100 THEN 'Normal'
+ELSE 'Alto'
+END
+
+
+SUBQUERY
+----------------------------------------------------------------
+
+SELECT *
+FROM Inventario
+WHERE Stock >
+(
+SELECT AVG(Stock)
+FROM Inventario
+);
+
+
+CTE
+----------------------------------------------------------------
+
+WITH VentasCTE AS
+(
+SELECT *
+FROM Ventas
+)
+
+SELECT *
+FROM VentasCTE;
+
+
+WINDOW FUNCTIONS
+----------------------------------------------------------------
+
+ROW_NUMBER()
+
+RANK()
+
+DENSE_RANK()
+
+LAG()
+
+LEAD()
+
+
+BUENAS PRACTICAS
+----------------------------------------------------------------
+
+Evitar:
+
+- SELECT *
+Preferir:
+SELECT SKU, Stock
+
+- Utilizar indices
+- Normalizar tablas
+- Evitar duplicados
+- Consultas limpias y ordenadas
+- Agregar notas done

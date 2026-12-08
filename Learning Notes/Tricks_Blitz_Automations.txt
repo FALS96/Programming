@@ -1,0 +1,122 @@
+BLITZ AUTOMATIZACION DE FLUJOS Y TAREAS
+-----------------------------------------------------------------------------------
+
+OBJETIVO
+Reducir tareas manuales, errores y tiempo operativo mediante automatización.
+
+1. POWER AUTOMATE (MICROSOFT)
+-----------------------------------------------------------------------------------
+• Automatiza flujos entre aplicaciones y servicios.
+• Permite crear flujos en la nube, flujos de escritorio (RPA) y procesos programados.
+• Incluye IA, minería de procesos y más de 1,000 conectores API.
+• Se integra de forma nativa con Teams, Excel, SharePoint y Outlook.
+
+Casos de uso:
+- Aprobaciones automáticas.
+- Notificaciones por correo o Teams.
+- Actualización de inventarios.
+- Reportes automáticos.
+
+Fuente oficial:
+Microsoft Learn - Power Automate
+https://learn.microsoft.com/es-es/power-automate/
+
+2. PYTHON
+-----------------------------------------------------------------------------------
+• Lenguaje ideal para scripting y automatización.
+• Permite automatizar archivos, bases de datos, reportes y análisis de datos.
+• Compatible con Windows, Linux y macOS.
+• Amplia biblioteca estándar para automatización.
+
+Librerías útiles:
+- pandas
+- openpyxl
+- sqlite3
+- os
+- pathlib
+- schedule
+- selenium
+
+Casos de uso:
+- Limpieza automatizada de datos.
+- Generación de reportes Excel.
+- Automatización de archivos CSV.
+- Web scraping.
+- Automatización de procesos de almacén.
+
+Fuente oficial:
+Python Documentation
+https://docs.python.org/
+
+3. EXCEL MACROS (VBA)
+-----------------------------------------------------------------------------------
+• Automatizan tareas repetitivas dentro de Office.
+• La grabadora de macros captura acciones y genera código VBA.
+• Permite automatizar formatos, reportes e integración entre aplicaciones Office.
+
+Casos de uso:
+- Formateo masivo.
+- Consolidación de reportes.
+- Envío de correos desde Excel.
+- Actualización de dashboards.
+
+Fuente oficial:
+Microsoft Support - Macros
+https://support.microsoft.com/es-es/excel/automate-tasks-with-the-macro-recorder
+
+4. POWER APPS
+-----------------------------------------------------------------------------------
+• Plataforma Low-Code para crear aplicaciones empresariales.
+• Permite construir apps web y móviles sin grandes conocimientos de programación.
+• Se integra con Power Automate y Power BI.
+
+Casos de uso:
+- Aplicaciones de inventario.
+- Inspecciones de almacén.
+- Solicitudes de materiales.
+- Formularios operativos.
+
+Fuente oficial:
+https://learn.microsoft.com/es-es/power-apps/
+
+5. MICROSOFT COPILOT STUDIO WORKFLOWS
+-----------------------------------------------------------------------------------
+• Automatiza tareas repetitivas mediante IA.
+• Integra aplicaciones y servicios mediante disparadores y acciones.
+• Permite flujos programados, manuales o basados en eventos.
+
+Casos de uso:
+- Agentes IA internos.
+- Respuestas automáticas.
+- Procesamiento documental.
+- Escalamiento inteligente de tareas.
+
+Fuente oficial:
+https://learn.microsoft.com/es-es/microsoft-copilot-studio/
+
+6. RPA (ROBOTIC PROCESS AUTOMATION)
+-----------------------------------------------------------------------------------
+• Usa robots de software para ejecutar tareas repetitivas basadas en reglas.
+• Emula acciones humanas sobre sistemas digitales.
+• Reduce errores y aumenta productividad.
+
+Plataforma destacada:
+UiPath
+
+Casos de uso:
+- Captura de datos.
+- Integración entre sistemas.
+- Procesamiento de transacciones.
+- Automatización administrativa.
+
+Fuente oficial:
+https://www.uipath.com/rpa/robotic-process-automation
+
+TIPS GUIAS DE DECISION
+-----------------------------------------------------------------------------------
+Si necesitas automatizar correos y aprobaciones -> Power Automate
+Si necesitas automatizar análisis y datos -> Python
+Si trabajas principalmente en Excel -> VBA / Macros
+Si necesitas una aplicación empresarial -> Power Apps
+Si necesitas IA + Automatización -> Copilot Studio
+Si necesitas automatizar sistemas completos -> UiPath RPA

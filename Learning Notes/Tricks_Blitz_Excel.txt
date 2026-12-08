@@ -1,0 +1,114 @@
+EXCEL BLITZ
+Nota: Archivo original en idioma español. Si desea la V-Ingles, se recomienda traducir pagina.
+--------------------------------------------------------------------
+
+FORMULAS BASICAS
+--------------------------------------------------------------------
+
+1 SUMA: Sumar valores
+
+=SUMA(A1:A10)
+
+2 PROMEDIO: Promedio de valores
+
+=PROMEDIO(A1:A10)
+
+3 MAX: El máximo de un conjunto de valores
+
+=MAX(A1:A10)
+
+4 MIN: El mínimo de un conjunto de valores
+
+=MIN(A1:A10)
+
+
+BUSQUEDAS
+--------------------------------------------------------------------
+
+1 BUSCARX: Puede buscar hacia la derecha, izquierda, arriba o abajo
+
+=BUSCARX()
+
+2 BUSCARV: Solo puede buscar hacia la derecha
+
+=BUSCARV()
+
+3 INDICE: Devolver un valor ubicado en la intersección de una fila y una columna dentro de un rango o matriz
+
+=INDICE()
+
+4 COINCIDIR: Buscar el mismo valor en un diferente rango de celdas
+
+=COINCIDIR()
+
+
+LOGICAS
+--------------------------------------------------------------------
+
+1 SI: Cumple el 100% de una condicion
+
+=SI()
+
+2 Y: Ademas. Agregar. Puente entre dos valores.
+
+=Y()
+
+3 O: Lógica boleana. True or False
+
+=O()
+
+4 SI.ERROR: Sirve para detectar cualquier error en una fórmula y reemplazarlo por un valor alternativo
+
+=SI.ERROR()
+
+
+TEXTO
+--------------------------------------------------------------------
+
+1 IZQUIERDA
+
+2 DERECHA
+
+3 EXTRAE
+
+4 CONCAT: Unir valores
+
+
+
+FECHAS
+--------------------------------------------------------------------
+
+1 HOY()
+
+2 AHORA()
+
+3 DIAS()
+
+4 DIAS.LAB()
+
+
+TABLAS DINAMICAS
+--------------------------------------------------------------------
+
+Agrupar
+Segmentadores
+Cronologias
+Campos calculados
+
+
+FORMATOS
+--------------------------------------------------------------------
+
+Formato condicional
+Escala de colores
+Barras de datos
+Iconos KPI
+
+
+HERRAMIENTAS CLAVE
+--------------------------------------------------------------------
+
+Power Query
+Power Pivot
+Solver
+Analisis Hipotesis
