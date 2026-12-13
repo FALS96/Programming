@@ -1,6 +1,6 @@
 # Data Analytics Learning Lab
 
-Personal learning materials and technical notes focused on Business Intelligence, data analysis, automation, and continuous improvement.
+Sharing tools, personal learning materials, and technical notes focused on business intelligence, data analytics, automation, and continuous improvement.
 
 ## Focus areas
 
