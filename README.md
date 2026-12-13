@@ -1,67 +1,35 @@
-*Welcome to my programming portfolio and personal materials*
+# Data Analytics Learning Lab
 
-# Objective #
-To offer material support to anyone interested in the field of business intelligence, 
-continuous improvement and data analysis, with digital tools in examples, lightning projects, quick reference guides and technical notes.
+Personal learning materials and technical notes focused on Business Intelligence, data analysis, automation, and continuous improvement.
 
-# Python #
+## Focus areas
+
+### Python
 - Data analysis with Pandas and NumPy
-- Seaborn and matplotlib exercises
 - Data cleaning and transformation
 - Reporting automation
-- API integrations
+- Visualization with Matplotlib and Seaborn
 
-# SQL #
+### SQL
 - Data querying and analysis
 - Joins and CTEs
 - Window functions
 - Business reporting
 
-# Excel #
+### Excel and Power BI foundations
 - Advanced formulas
 - Power Query
 - Pivot Tables
-- Dashboard development
 - KPI calculations
+- Dashboard development
 
-# HTML5 #
-- Semantic structure of web pages
-- Interactive forms and data validation
-- Tables, video, and multimedia content
-- Responsive layouts with Flexbox and Grid
-- Holy Grail Layout
-- Integration of modern components
-
-# CSS3 #
-- Advanced Flexbox
-- CSS Grid Layout
-- Pseudo-classes and pseudo-elements
-- Transitions and animations
-- Shadows and visual effects
-- Custom backgrounds
-
-# Power Automate #
-- Workflow automation
+### Automation
+- Power Automate workflows
 - Automated notifications
+- SAP data extraction workflows
 
-# Learning Notes #
-- Technical notes
-- Quick reference guides
-- Best practices
-- Cheat sheets
-- Personal learning documentation
+## About
 
-# About the Author #
-*Lira Felix*
+**Félix Lira** — Data Analyst / Business Intelligence profile with experience in operations, inventory, SAP ERP, and Lean continuous improvement.
 
-Professional Interests:
-
-- Business Intelligence.
-- Data Analysis.
-- Supply Chain Analysis.
-- Warehouse Operations.
-- Inventory Management.
-- Data Engineer.
-- Process Automation.
-- Inventory Control Supervisor.
-
+Professional interests: Business Intelligence, Data Analysis, Supply Chain Analytics, Data Engineering foundations, and process automation.
